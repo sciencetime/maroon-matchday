@@ -1,0 +1,498 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maroon Matchday - Hearts FC Fan Companion</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <h1 class="app-title">
+                    <i class="fas fa-heart"></i> Maroon Matchday
+                </h1>
+                <p class="app-subtitle">Hearts FC Companion</p>
+            </div>
+        </header>
+
+        <!-- Tab Navigation -->
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="home">
+                <i class="fas fa-home"></i>
+                <span>Home</span>
+            </button>
+            <button class="tab-btn" data-tab="news">
+                <i class="fas fa-newspaper"></i>
+                <span>News</span>
+            </button>
+            <button class="tab-btn" data-tab="fixtures">
+                <i class="fas fa-calendar"></i>
+                <span>Fixtures</span>
+            </button>
+            <button class="tab-btn" data-tab="downloads">
+                <i class="fas fa-download"></i>
+                <span>Downloads</span>
+            </button>
+        </nav>
+
+        <!-- Tab Content -->
+        <main class="tab-content">
+            <!-- HOME TAB -->
+            <section id="home" class="tab-pane active">
+                <!-- Hero Section -->
+                <div class="hero-section">
+                    <div class="hero-background">
+                        <div class="gradient-shape shape-1"></div>
+                        <div class="gradient-shape shape-2"></div>
+                    </div>
+                    <div class="hero-content">
+                        <h2>Welcome Back, Jambos!</h2>
+                        <p>Ready for matchday?</p>
+                    </div>
+                </div>
+
+                <!-- Next Match Card -->
+                <div class="card-section">
+                    <h3 class="section-title">Next Match</h3>
+                    <div class="next-match-card">
+                        <div class="match-date">
+                            <span class="day">29</span>
+                            <span class="month">JUL</span>
+                        </div>
+                        <div class="match-info">
+                            <div class="team hearts-home">
+                                <div class="team-badge">🔴</div>
+                                <span class="team-name">Hearts</span>
+                            </div>
+                            <div class="match-vs">
+                                <span class="time">19:45</span>
+                                <span class="competition">SPL</span>
+                            </div>
+                            <div class="team away">
+                                <span class="team-name">Celtic</span>
+                                <div class="team-badge">🟢</div>
+                            </div>
+                        </div>
+                        <div class="match-venue">
+                            <i class="fas fa-map-marker-alt"></i> Tynecastle Park
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Current Table Position -->
+                <div class="card-section">
+                    <h3 class="section-title">Table Position</h3>
+                    <div class="table-card">
+                        <div class="table-position">
+                            <div class="position-badge">3rd</div>
+                            <div class="position-stats">
+                                <p class="position-label">Current Position</p>
+                                <p class="position-points">48 Points</p>
+                                <p class="position-record">16W 0D 2L</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Latest News Preview -->
+                <div class="card-section">
+                    <div class="section-header">
+                        <h3 class="section-title">Latest News</h3>
+                        <a href="#news" class="see-all-link">View All</a>
+                    </div>
+                    <div class="news-preview">
+                        <article class="news-card-small">
+                            <div class="news-date">2 hours ago</div>
+                            <h4>Naismith Signs New Contract Extension</h4>
+                            <p>Manager extends stay at Tynecastle Park through 2026</p>
+                        </article>
+                        <article class="news-card-small">
+                            <div class="news-date">5 hours ago</div>
+                            <h4>Squad Announced for Celtic Clash</h4>
+                            <p>Full squad list revealed for Saturday's big match</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- NEWS TAB -->
+            <section id="news" class="tab-pane">
+                <div class="page-header">
+                    <h2>Hearts FC News</h2>
+                    <p>Latest updates and stories</p>
+                </div>
+
+                <div class="news-list">
+                    <article class="news-card">
+                        <div class="news-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-newspaper"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-source">Hearts Official</span>
+                                <span class="news-date">2 hours ago</span>
+                            </div>
+                            <h3 class="news-title">Naismith Signs New Contract Extension</h3>
+                            <p class="news-excerpt">Manager Robbie Naismith has committed his future to Hearts FC, signing a new contract extension that will keep him at Tynecastle Park through 2026.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-users"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-source">SPL Updates</span>
+                                <span class="news-date">5 hours ago</span>
+                            </div>
+                            <h3 class="news-title">Squad Announced for Celtic Clash</h3>
+                            <p class="news-excerpt">The full Hearts squad has been named for Saturday's crucial Scottish Premiership encounter against Celtic at Tynecastle Park.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-trophy"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-source">Hearts News</span>
+                                <span class="news-date">1 day ago</span>
+                            </div>
+                            <h3 class="news-title">Player of the Month: August Performance Review</h3>
+                            <p class="news-excerpt">We review the standout performances of Hearts players this month, highlighting key moments and statistics from our recent fixtures.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-star"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-source">Academy</span>
+                                <span class="news-date">2 days ago</span>
+                            </div>
+                            <h3 class="news-title">Academy Talent Shines in Development Squad</h3>
+                            <p class="news-excerpt">Young prospects from the Hearts Academy continue to impress, with several players catching the eye of the first-team coaching staff.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+
+                    <article class="news-card">
+                        <div class="news-image">
+                            <div class="image-placeholder">
+                                <i class="fas fa-headset"></i>
+                            </div>
+                        </div>
+                        <div class="news-content">
+                            <div class="news-meta">
+                                <span class="news-source">Community</span>
+                                <span class="news-date">3 days ago</span>
+                            </div>
+                            <h3 class="news-title">Community Event: Supporter Meet & Greet</h3>
+                            <p class="news-excerpt">Upcoming supporter event at Tynecastle Park featuring Q&A with first-team players and exclusive behind-the-scenes tours.</p>
+                            <a href="#" class="read-more">Read More →</a>
+                        </div>
+                    </article>
+                </div>
+            </section>
+
+            <!-- FIXTURES TAB -->
+            <section id="fixtures" class="tab-pane">
+                <div class="page-header">
+                    <h2>Fixtures & Results</h2>
+                    <p>Scottish Premiership</p>
+                </div>
+
+                <!-- Upcoming Fixtures -->
+                <div class="fixtures-section">
+                    <h3 class="section-title">Upcoming Fixtures</h3>
+                    <div class="fixtures-list">
+                        <div class="fixture-card upcoming">
+                            <div class="fixture-date">
+                                <span class="fixture-day">29</span>
+                                <span class="fixture-month">JUL</span>
+                            </div>
+                            <div class="fixture-details">
+                                <div class="fixture-teams">
+                                    <span class="team-name">Hearts</span>
+                                    <span class="vs">vs</span>
+                                    <span class="team-name">Celtic</span>
+                                </div>
+                                <div class="fixture-info">
+                                    <span class="fixture-time">19:45</span>
+                                    <span class="fixture-venue">Tynecastle Park</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fixture-card upcoming">
+                            <div class="fixture-date">
+                                <span class="fixture-day">02</span>
+                                <span class="fixture-month">AUG</span>
+                            </div>
+                            <div class="fixture-details">
+                                <div class="fixture-teams">
+                                    <span class="team-name">Rangers</span>
+                                    <span class="vs">vs</span>
+                                    <span class="team-name">Hearts</span>
+                                </div>
+                                <div class="fixture-info">
+                                    <span class="fixture-time">15:00</span>
+                                    <span class="fixture-venue">Ibrox Stadium</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fixture-card upcoming">
+                            <div class="fixture-date">
+                                <span class="fixture-day">05</span>
+                                <span class="fixture-month">AUG</span>
+                            </div>
+                            <div class="fixture-details">
+                                <div class="fixture-teams">
+                                    <span class="team-name">Hearts</span>
+                                    <span class="vs">vs</span>
+                                    <span class="team-name">Aberdeen</span>
+                                </div>
+                                <div class="fixture-info">
+                                    <span class="fixture-time">19:45</span>
+                                    <span class="fixture-venue">Tynecastle Park</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Recent Results -->
+                <div class="fixtures-section">
+                    <h3 class="section-title">Recent Results</h3>
+                    <div class="fixtures-list">
+                        <div class="fixture-card result">
+                            <div class="fixture-date">
+                                <span class="fixture-day">26</span>
+                                <span class="fixture-month">JUL</span>
+                            </div>
+                            <div class="fixture-details">
+                                <div class="fixture-teams">
+                                    <span class="team-name">Hearts</span>
+                                    <span class="score">2 - 1</span>
+                                    <span class="team-name">Hibs</span>
+                                </div>
+                                <div class="fixture-info result-info">
+                                    <span class="result-status">WIN</span>
+                                    <span class="fixture-venue">Tynecastle Park</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fixture-card result">
+                            <div class="fixture-date">
+                                <span class="fixture-day">22</span>
+                                <span class="fixture-month">JUL</span>
+                            </div>
+                            <div class="fixture-details">
+                                <div class="fixture-teams">
+                                    <span class="team-name">St Johnstone</span>
+                                    <span class="score">0 - 0</span>
+                                    <span class="team-name">Hearts</span>
+                                </div>
+                                <div class="fixture-info result-info">
+                                    <span class="result-status">DRAW</span>
+                                    <span class="fixture-venue">McDiarmid Park</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="fixture-card result">
+                            <div class="fixture-date">
+                                <span class="fixture-day">19</span>
+                                <span class="fixture-month">JUL</span>
+                            </div>
+                            <div class="fixture-details">
+                                <div class="fixture-teams">
+                                    <span class="team-name">Hearts</span>
+                                    <span class="score">3 - 2</span>
+                                    <span class="team-name">Livingston</span>
+                                </div>
+                                <div class="fixture-info result-info">
+                                    <span class="result-status">WIN</span>
+                                    <span class="fixture-venue">Tynecastle Park</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Table Placeholder -->
+                <div class="fixtures-section">
+                    <h3 class="section-title">Scottish Premiership Table</h3>
+                    <div class="table-placeholder">
+                        <div class="table-row header">
+                            <span class="col-pos">Pos</span>
+                            <span class="col-team">Team</span>
+                            <span class="col-stat">P</span>
+                            <span class="col-stat">W</span>
+                            <span class="col-stat">D</span>
+                            <span class="col-stat">L</span>
+                            <span class="col-stat">GD</span>
+                            <span class="col-stat">Pts</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="col-pos">1</span>
+                            <span class="col-team">Celtic</span>
+                            <span class="col-stat">18</span>
+                            <span class="col-stat">16</span>
+                            <span class="col-stat">2</span>
+                            <span class="col-stat">0</span>
+                            <span class="col-stat">+32</span>
+                            <span class="col-stat">50</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="col-pos">2</span>
+                            <span class="col-team">Rangers</span>
+                            <span class="col-stat">18</span>
+                            <span class="col-stat">15</span>
+                            <span class="col-stat">1</span>
+                            <span class="col-stat">2</span>
+                            <span class="col-stat">+24</span>
+                            <span class="col-stat">46</span>
+                        </div>
+                        <div class="table-row hearts-row">
+                            <span class="col-pos">3</span>
+                            <span class="col-team">Hearts</span>
+                            <span class="col-stat">18</span>
+                            <span class="col-stat">16</span>
+                            <span class="col-stat">0</span>
+                            <span class="col-stat">2</span>
+                            <span class="col-stat">+18</span>
+                            <span class="col-stat">48</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="col-pos">4</span>
+                            <span class="col-team">Aberdeen</span>
+                            <span class="col-stat">18</span>
+                            <span class="col-stat">13</span>
+                            <span class="col-stat">1</span>
+                            <span class="col-stat">4</span>
+                            <span class="col-stat">+15</span>
+                            <span class="col-stat">40</span>
+                        </div>
+                        <div class="table-row">
+                            <span class="col-pos">5</span>
+                            <span class="col-team">Hibernian</span>
+                            <span class="col-stat">18</span>
+                            <span class="col-stat">11</span>
+                            <span class="col-stat">2</span>
+                            <span class="col-stat">5</span>
+                            <span class="col-stat">+8</span>
+                            <span class="col-stat">35</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- DOWNLOADS TAB -->
+            <section id="downloads" class="tab-pane">
+                <div class="page-header">
+                    <h2>Phone Wallpapers</h2>
+                    <p>Maroon, White & Gold Designs</p>
+                </div>
+
+                <div class="wallpapers-grid">
+                    <!-- Wallpaper 1 -->
+                    <div class="wallpaper-card">
+                        <div class="wallpaper-preview wallpaper-1"></div>
+                        <div class="wallpaper-info">
+                            <h4>Geometric Maroon</h4>
+                            <p>1080 x 2340px</p>
+                            <button class="download-btn" onclick="downloadWallpaper('wallpaper-1.png')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Wallpaper 2 -->
+                    <div class="wallpaper-card">
+                        <div class="wallpaper-preview wallpaper-2"></div>
+                        <div class="wallpaper-info">
+                            <h4>Gold Stripes</h4>
+                            <p>1080 x 2340px</p>
+                            <button class="download-btn" onclick="downloadWallpaper('wallpaper-2.png')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Wallpaper 3 -->
+                    <div class="wallpaper-card">
+                        <div class="wallpaper-preview wallpaper-3"></div>
+                        <div class="wallpaper-info">
+                            <h4>Abstract Waves</h4>
+                            <p>1080 x 2340px</p>
+                            <button class="download-btn" onclick="downloadWallpaper('wallpaper-3.png')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Wallpaper 4 -->
+                    <div class="wallpaper-card">
+                        <div class="wallpaper-preview wallpaper-4"></div>
+                        <div class="wallpaper-info">
+                            <h4>Marble Texture</h4>
+                            <p>1080 x 2340px</p>
+                            <button class="download-btn" onclick="downloadWallpaper('wallpaper-4.png')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Wallpaper 5 -->
+                    <div class="wallpaper-card">
+                        <div class="wallpaper-preview wallpaper-5"></div>
+                        <div class="wallpaper-info">
+                            <h4>Gradient Fade</h4>
+                            <p>1080 x 2340px</p>
+                            <button class="download-btn" onclick="downloadWallpaper('wallpaper-5.png')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Wallpaper 6 -->
+                    <div class="wallpaper-card">
+                        <div class="wallpaper-preview wallpaper-6"></div>
+                        <div class="wallpaper-info">
+                            <h4>Hexagon Grid</h4>
+                            <p>1080 x 2340px</p>
+                            <button class="download-btn" onclick="downloadWallpaper('wallpaper-6.png')">
+                                <i class="fas fa-download"></i> Download
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </section>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
